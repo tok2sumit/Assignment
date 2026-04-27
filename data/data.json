@@ -1,0 +1,12 @@
+{
+    "alert_data": {
+        "source": "qa_alert_src_IosNm",
+        "destination": "qa_alert_dest_IosNm",
+        "template": "qa_tmpl_IosNm",
+        "destination_name": "qa_dest_IosNm",
+        "alert": "qa_alert_IosNm"
+    },
+    "dashboard_data": {
+        "dashboard_name": "qa_dash_1777295782"
+    }
+}
